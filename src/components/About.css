@@ -1,0 +1,57 @@
+.about-section {
+  padding: 6rem 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.about-container {
+  display: flex;
+  gap: 2rem;
+  margin-top: 3rem;
+}
+
+.about-text, .about-skills {
+  flex: 1;
+  padding: 2.5rem;
+}
+
+.about-text h3, .about-skills h3 {
+  font-size: 1.8rem;
+  color: var(--text-light);
+  margin-bottom: 1.5rem;
+}
+
+.about-text p {
+  margin-bottom: 1rem;
+  line-height: 1.8;
+}
+
+.skills-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.skill-chip {
+  background: rgba(102, 252, 241, 0.1);
+  color: var(--primary-color);
+  padding: 0.6rem 1.2rem;
+  border-radius: 20px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  border: 1px solid rgba(102, 252, 241, 0.3);
+  transition: all 0.3s ease;
+  cursor: default;
+}
+
+.skill-chip:hover {
+  background: rgba(102, 252, 241, 0.2);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 10px rgba(102, 252, 241, 0.2);
+}
+
+@media (max-width: 992px) {
+  .about-container {
+    flex-direction: column;
+  }
+}
